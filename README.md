@@ -166,14 +166,46 @@ users to go through the official channel they were given when they joined.
 
 ## Deployment
 
-Streamlit Community Cloud: point it at this repository, `app.py` as the entry
-point. Nothing else is required — no secrets, no environment variables, and no
-persistent storage. `@st.cache_resource` builds the matcher once per process,
-so the free tier is ample.
+The repository is ready to deploy as-is. There are **no secrets, no
+environment variables and no persistent storage** to configure, and nothing is
+written to disk at runtime.
 
-Any other host works the same way:
+What is in place:
+
+| | |
+| --- | --- |
+| Entry point | `app.py` at the repository root |
+| Runtime dependencies | `requirements.txt` — Streamlit only |
+| Presentation defaults | `.streamlit/config.toml` (theme, minimal toolbar, usage stats off, tracebacks kept off the page) |
+| Start-up cost | one matcher build per process, via `@st.cache_resource` |
+
+### Streamlit Community Cloud
+
+Publishing needs your own Streamlit account and dashboard — it cannot be done
+from the repository. The steps:
+
+1. Sign in at <https://share.streamlit.io> with the GitHub account that owns
+   this repository, and authorise Streamlit to read it.
+2. Click **Create app**, then **Deploy a public app from GitHub**.
+3. Set **Repository** to this repository, **Branch** to `main`, and
+   **Main file path** to `app.py`.
+4. Optionally set the app's URL subdomain on the same screen; this is the
+   address the app will live at.
+5. If the build fails on the Python version, reopen **Advanced settings** and
+   choose a different one, then redeploy.
+6. Click **Deploy**. The first build installs Streamlit and takes a few
+   minutes; after that, every push to `main` redeploys automatically.
+
+Once it is live, add the URL to this README and to the repository's About
+panel. It is deliberately not recorded here, because the app has not been
+deployed yet.
+
+### Anywhere else
+
+Any host that can run a Python process works, with no other changes:
 
 ```bash
+pip install -r requirements.txt
 streamlit run app.py --server.port $PORT --server.address 0.0.0.0
 ```
 
