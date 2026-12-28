@@ -1,5 +1,7 @@
 # Internship FAQ Assistant
 
+**Live app: <https://codealpha-internship-faq-chatbot-wzmynxl5fpnx6dkxnpmk7t.streamlit.app>**
+
 A small, dependency-light Streamlit app that answers internship FAQs **only**
 from a reviewed knowledge base file. It never generates text, never calls an
 external service, and says plainly when it does not know.
@@ -196,9 +198,10 @@ from the repository. The steps:
 6. Click **Deploy**. The first build installs Streamlit and takes a few
    minutes; after that, every push to `main` redeploys automatically.
 
-Once it is live, add the URL to this README and to the repository's About
-panel. It is deliberately not recorded here, because the app has not been
-deployed yet.
+The app is deployed at <https://codealpha-internship-faq-chatbot-wzmynxl5fpnx6dkxnpmk7t.streamlit.app>
+and tracks `main`, so every push to `main` redeploys it. If a change to
+`requirements.txt` does not seem to take effect, use **⋮ → Reboot app** in the
+dashboard to force a clean rebuild of the environment.
 
 ### Anywhere else
 
