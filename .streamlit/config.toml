@@ -1,0 +1,15 @@
+# Applies locally and on Streamlit Community Cloud.
+# Only presentation defaults are set here; nothing secret belongs in this file.
+
+[theme]
+base = "light"
+primaryColor = "#4f46e5"
+
+[client]
+# Keep Python tracebacks off the user-facing page. The app already shows a
+# readable error screen if the knowledge base fails to load.
+showErrorDetails = "stacktrace"
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false
