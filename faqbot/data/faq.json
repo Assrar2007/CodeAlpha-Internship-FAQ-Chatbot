@@ -1,0 +1,120 @@
+{
+  "$comment": "Knowledge base for the internship FAQ assistant. Every entry carries a review status. Entries with status 'unverified' were inherited from the original prototype and have NOT been confirmed against an official source; the UI labels them as such. Change a status to 'verified' only after an owner has checked the answer against a named source, and fill in 'source' and 'last_reviewed' (YYYY-MM-DD) at the same time.",
+  "version": 2,
+  "escalation": {
+    "message": "This assistant is an unofficial student project and is not an official CodeAlpha support channel. For anything official - policies, dates, certificates, payments, submissions - please ask the internship coordinator through the official channel you were given when you joined.",
+    "contacts": []
+  },
+  "entries": [
+    {
+      "id": "what-is-codealpha",
+      "category": "About",
+      "question": "What is CodeAlpha?",
+      "variants": ["Who are CodeAlpha?", "Tell me about the company", "What does CodeAlpha do?"],
+      "answer": "CodeAlpha is described as a software development and training company offering internships in technology domains.",
+      "status": "unverified",
+      "source": null,
+      "last_reviewed": null,
+      "links": []
+    },
+    {
+      "id": "internship-duration",
+      "category": "Programme",
+      "question": "What is the duration of the internship?",
+      "variants": ["How long is the internship?", "How many weeks does it run?", "internship length"],
+      "answer": "The prototype stated the internship typically runs for one month. Durations can differ by cohort and domain.",
+      "status": "unverified",
+      "source": null,
+      "last_reviewed": null,
+      "links": []
+    },
+    {
+      "id": "number-of-tasks",
+      "category": "Tasks",
+      "question": "How many tasks should I complete?",
+      "variants": ["Minimum number of tasks", "How many projects are required?", "task requirement"],
+      "answer": "The prototype stated a minimum of two tasks is needed for successful completion. Task counts can differ by cohort and domain.",
+      "status": "unverified",
+      "source": null,
+      "last_reviewed": null,
+      "links": []
+    },
+    {
+      "id": "certificates",
+      "category": "Certificates",
+      "question": "What certificates will I receive?",
+      "variants": ["Do I get a certificate?", "offer letter", "letter of recommendation", "completion certificate"],
+      "answer": "The prototype mentioned an offer letter and a completion certificate, with a letter of recommendation depending on performance.",
+      "status": "unverified",
+      "source": null,
+      "last_reviewed": null,
+      "links": []
+    },
+    {
+      "id": "is-it-paid",
+      "category": "Payment",
+      "question": "Is the internship paid?",
+      "variants": ["Do interns get a stipend?", "salary", "is there any payment", "do I have to pay a fee?"],
+      "answer": "The prototype stated the internship is unpaid. Payment terms are exactly the kind of detail that changes between cohorts, so please confirm this with the coordinator rather than relying on this answer.",
+      "status": "unverified",
+      "source": null,
+      "last_reviewed": null,
+      "links": []
+    },
+    {
+      "id": "task-submission",
+      "category": "Tasks",
+      "question": "How do I submit tasks?",
+      "variants": ["Where do I upload my work?", "submission process", "submission link"],
+      "answer": "The prototype said tasks are submitted through a form link shared in the cohort's group. This assistant does not hold that link - use the one sent to your own cohort.",
+      "status": "unverified",
+      "source": null,
+      "last_reviewed": null,
+      "links": []
+    },
+    {
+      "id": "placement-support",
+      "category": "Programme",
+      "question": "Do we get placement support?",
+      "variants": ["job assistance", "resume help", "will you help me get placed?"],
+      "answer": "The prototype mentioned placement and resume-building support. The scope of any such support is not documented here.",
+      "status": "unverified",
+      "source": null,
+      "last_reviewed": null,
+      "links": []
+    },
+    {
+      "id": "skills-required",
+      "category": "Eligibility",
+      "question": "What skills are required?",
+      "variants": ["eligibility", "prerequisites", "do I need experience?", "who can apply"],
+      "answer": "The prototype said basic programming knowledge in your chosen domain is recommended.",
+      "status": "unverified",
+      "source": null,
+      "last_reviewed": null,
+      "links": []
+    },
+    {
+      "id": "linkedin-post",
+      "category": "Programme",
+      "question": "Do I need to post on LinkedIn?",
+      "variants": ["social media requirement", "should I share my progress online?"],
+      "answer": "The prototype said interns are encouraged to post their progress on LinkedIn. Whether this is required or merely encouraged is not confirmed here.",
+      "status": "unverified",
+      "source": null,
+      "last_reviewed": null,
+      "links": []
+    },
+    {
+      "id": "about-this-assistant",
+      "category": "About",
+      "question": "Is this an official CodeAlpha support channel?",
+      "variants": ["are you official", "who made this bot", "can I trust these answers", "what is this chatbot"],
+      "answer": "No. This is a student-built FAQ assistant and is not operated by or affiliated with CodeAlpha. It can only repeat what is written in its own knowledge base file, and most of that content has not yet been verified against an official source.",
+      "status": "verified",
+      "source": "This repository's README and knowledge base file",
+      "last_reviewed": "2026-12-28",
+      "links": []
+    }
+  ]
+}
